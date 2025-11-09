@@ -1,0 +1,6 @@
+@Proyecto_Final___Inmobiliaria_HostAddress = http://localhost:5173
+
+GET {{Proyecto_Final___Inmobiliaria_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
